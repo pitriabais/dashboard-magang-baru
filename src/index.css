@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* KELOMPOK DAFTAR FONT (TAILWIND V4) */
+@theme {
+  /* Mengubungkan class 'font-inter' ke Google Fonts yang ada di index.html */
+  --font-inter: "Inter", sans-serif;
+  
+  /* Menghubungkan class 'font-mont' ke @font-face lokal di bawah */
+  --font-mont: "MontCustom", sans-serif;
+  --font-lato: "Lato", sans-serif;
+}
+
+/* @font-face lokal untuk Mont (Inter dihapus karena ambil dari Google Fonts) */
+@font-face {
+  font-family: 'Mont';
+  src: url('./assets/fonts/Mont-HeavyDEMO.otf') format('opentype'); 
+  font-weight: 900;
+  font-style: normal;
+}
